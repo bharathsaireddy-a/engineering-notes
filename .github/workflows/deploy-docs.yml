@@ -30,6 +30,12 @@ jobs:
       - name: Install MkDocs Material
         run: pip install mkdocs-material
 
+      - name: Stage notes for MkDocs
+        run: |
+          mkdir -p _site_src
+          cp README.md _site_src/
+          cp -r backend-notes agentic-ai-notes ai-ml-notes _site_src/
+
       - name: Build static HTML site
         run: mkdocs build --strict
 

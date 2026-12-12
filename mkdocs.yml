@@ -4,10 +4,8 @@ site_url: https://bharathsaireddy-a.github.io/engineering-notes/
 repo_url: https://github.com/bharathsaireddy-a/engineering-notes
 repo_name: bharathsaireddy-a/engineering-notes
 
-docs_dir: .
-exclude_docs: |
-  _templates/
-  mkdocs.yml
+docs_dir: _site_src
+site_dir: site
 
 theme:
   name: material
