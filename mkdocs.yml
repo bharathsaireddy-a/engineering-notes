@@ -1,0 +1,42 @@
+site_name: Engineering Notes — Bharath Sai Reddy Avuthu
+site_description: Daily learning notes on Backend Engineering, Agentic AI, and AI & Machine Learning.
+site_url: https://bharathsaireddy-a.github.io/engineering-notes/
+repo_url: https://github.com/bharathsaireddy-a/engineering-notes
+repo_name: bharathsaireddy-a/engineering-notes
+
+docs_dir: .
+exclude_docs: |
+  _templates/
+  mkdocs.yml
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: cyan
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to light mode
+    - scheme: default
+      primary: cyan
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences

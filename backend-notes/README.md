@@ -11,7 +11,7 @@ Daily notes on backend engineering, API architecture, databases, and cloud infra
 
 | Date | Topic | Key Takeaway | Link |
 | :--- | :--- | :--- | :--- |
-| _TBD_ | _First entry_ | _Brief summary_ | — |
+| 2026-12-12 | LSM-Trees & SSTables: Storage and Retrieval Basics | Fast writes via MemTable + WAL, sorted immutable SSTables, merge-sort compaction, and Bloom filters | [lsm-trees.md](./lsm-trees.md) |
 
 ---
 
